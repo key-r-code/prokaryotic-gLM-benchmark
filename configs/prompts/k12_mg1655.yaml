@@ -1,0 +1,27 @@
+strain_name: "E. coli K-12 MG1655"
+ncbi_accession: "GCF_000005845.2"
+genome_size_bp: 4641652
+gc_content: 0.508
+strain_type: "lab"
+
+regions:
+  - region_id: "core_001"
+    region_type: "core"
+    description: "Conserved core genomic region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on pan-genome analysis"
+
+  - region_id: "strain_specific_001"
+    region_type: "strain_specific"
+    description: "K-12 specific genomic island"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on comparative genomics"
+
+  - region_id: "variable_001"
+    region_type: "variable"
+    description: "Variable region with phage insertions"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on genome annotation"

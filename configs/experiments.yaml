@@ -1,0 +1,40 @@
+experiments:
+  exp1_gene_scale:
+    description: "Gene-scale sequence generation"
+    generation_length_nt: 1000
+    prompt_length_nt: 500
+    num_sequences: 200
+    models:
+      - evo2_40b
+      - evo1_5
+      - genomeocean
+      - megadna
+      - generator_1_2b
+      - generator_3b
+      - hyenadna_160m
+      - hyenadna_1_6b
+    strains:
+      - k12_mg1655
+      - o157h7_edl933
+      - cft073
+      - nissle1917
+
+  exp2_multigene_scale:
+    description: "Multi-gene-scale sequence generation"
+    generation_length_nt: 10000
+    prompt_length_nt: 5000
+    num_sequences: 200
+    models:
+      - evo2_40b
+      - evo1_5
+      - genomeocean
+      - megadna
+      - generator_1_2b
+      - generator_3b
+      - hyenadna_160m
+      - hyenadna_1_6b
+    strains:
+      - k12_mg1655
+      - o157h7_edl933
+      - cft073
+      - nissle1917

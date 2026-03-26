@@ -1,0 +1,13 @@
+model_name: "Evo 2 40B"
+model_id: "arcinstitute/evo2-40b"
+architecture: "StripedHyena2"
+tokenization: "single-nucleotide"
+context_length: 1_000_000
+parameters: "40B"
+training_data: "Prokaryotic and eukaryotic genomes from OpenGenome2 dataset"
+role: "primary"
+
+sampling:
+  temperature: 0.7
+  top_k: 4
+  top_p: 1.0

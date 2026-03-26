@@ -1,0 +1,27 @@
+strain_name: "E. coli O157:H7 EDL933"
+ncbi_accession: "GCF_000006665.1"
+genome_size_bp: 5528445
+gc_content: 0.505
+strain_type: "pathogenic"
+
+regions:
+  - region_id: "core_001"
+    region_type: "core"
+    description: "Conserved core genomic region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on pan-genome analysis"
+
+  - region_id: "strain_specific_001"
+    region_type: "strain_specific"
+    description: "O157:H7 pathogenicity island"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - includes LEE and Shiga toxin loci"
+
+  - region_id: "variable_001"
+    region_type: "variable"
+    description: "Variable region with prophage elements"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on genome annotation"

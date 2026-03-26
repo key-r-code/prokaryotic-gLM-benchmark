@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+docs/
+
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+CLAUDE.md
+literature/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data should not be committed
+data/generated/**
+data/references/**
+results/**
+
+# Large sequence files
+*.fasta

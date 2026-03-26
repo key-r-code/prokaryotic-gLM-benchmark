@@ -1,0 +1,13 @@
+model_name: "Evo 1.5 8k Base"
+model_id: "evo-design/evo-1.5-8k-base"
+architecture: "StripedHyena1"
+tokenization: "single-nucleotide"
+context_length: 131_000
+parameters: "7B"
+training_data: "Prokaryotic and phage genomes from OpenGenome dataset"
+role: "primary"
+
+sampling:
+  temperature: 0.7
+  top_k: 4
+  top_p: 1.0

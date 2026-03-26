@@ -1,0 +1,13 @@
+model_name: "Generator 1.2B"
+model_id: TBD
+architecture: "TransformerDecoder"
+tokenization: "6-mer"
+context_length: 98_000
+parameters: "1.2B"
+training_data: "Genomic sequences (details TBD)"
+role: "negative_control"
+
+sampling:
+  temperature: TBD
+  top_k: TBD
+  top_p: TBD

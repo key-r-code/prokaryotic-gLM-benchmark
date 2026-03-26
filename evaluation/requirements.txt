@@ -1,0 +1,13 @@
+biopython
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pyyaml
+click
+
+# Bioinformatics tools (Python wrappers / dependencies)
+# pyrodigal
+# pyhmmer

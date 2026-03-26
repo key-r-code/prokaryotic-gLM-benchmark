@@ -1,0 +1,13 @@
+model_name: "HyenaDNA 160M"
+model_id: "LongSafari/hyenadna-medium-160k-seqlen-hf"
+architecture: "Hyena"
+tokenization: "single-nucleotide"
+context_length: 1_000_000
+parameters: "160M"
+training_data: "Human reference genome"
+role: "negative_control"
+
+sampling:
+  temperature: TBD
+  top_k: TBD
+  top_p: TBD

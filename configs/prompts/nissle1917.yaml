@@ -1,0 +1,27 @@
+strain_name: "E. coli Nissle 1917"
+ncbi_accession: TBD
+genome_size_bp: 5070000
+gc_content: 0.507
+strain_type: "commensal"
+
+regions:
+  - region_id: "core_001"
+    region_type: "core"
+    description: "Conserved core genomic region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on pan-genome analysis"
+
+  - region_id: "strain_specific_001"
+    region_type: "strain_specific"
+    description: "Nissle 1917-specific probiotic-associated region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on comparative genomics"
+
+  - region_id: "variable_001"
+    region_type: "variable"
+    description: "Variable region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on genome annotation"

@@ -1,0 +1,13 @@
+model_name: "HyenaDNA 1.6B"
+model_id: "LongSafari/hyenadna-large-1m-seqlen-hf"
+architecture: "Hyena"
+tokenization: "single-nucleotide"
+context_length: 1_000_000
+parameters: "1.6B"
+training_data: "Human reference genome"
+role: "negative_control"
+
+sampling:
+  temperature: TBD
+  top_k: TBD
+  top_p: TBD

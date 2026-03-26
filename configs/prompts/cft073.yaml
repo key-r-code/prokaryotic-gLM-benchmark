@@ -1,0 +1,27 @@
+strain_name: "E. coli CFT073"
+ncbi_accession: "GCF_000007445.1"
+genome_size_bp: 5231428
+gc_content: 0.505
+strain_type: "uropathogenic"
+
+regions:
+  - region_id: "core_001"
+    region_type: "core"
+    description: "Conserved core genomic region"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on pan-genome analysis"
+
+  - region_id: "strain_specific_001"
+    region_type: "strain_specific"
+    description: "UPEC-specific pathogenicity island"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - includes PAI-CFT073 loci"
+
+  - region_id: "variable_001"
+    region_type: "variable"
+    description: "Variable region with genomic islands"
+    coordinates_start: TBD
+    coordinates_end: TBD
+    notes: "Placeholder - to be defined based on genome annotation"
